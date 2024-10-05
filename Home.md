@@ -46,6 +46,3 @@ https://discord.gg/TBgrkRCxDk
 
 ## Script
 - On the discord :-)
-
-
-© xBackpack 2024
