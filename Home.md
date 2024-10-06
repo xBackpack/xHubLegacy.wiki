@@ -5,7 +5,8 @@ A solo project made by xBackpack.
 ### Main
 - Speed Boost
 - Jump Enabler
-- Noclip **(Coming soon)**
+- No Acceleration
+- Noclip
 - Fly **(Coming soon)**
 - Mute Ambience
 - Mute Footsteps
@@ -20,6 +21,8 @@ A solo project made by xBackpack.
 - Field of View controller
 - Third Person
 - Fullbright
+- No Fog
+- X-ray effect
 
 ### Entity
 - Anti Eyefestation
