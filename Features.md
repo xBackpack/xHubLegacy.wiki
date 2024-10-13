@@ -1,34 +1,34 @@
 # Main
 
-## Movement
+### Movement
 - Speed Boost
 - Jump Enabler
 - No Acceleration
 - Noclip
 - Fly **(Coming soon)**
 
-## Sound
+### Sound
 - Mute Ambience
 - Mute Footsteps
 - Mute Anticipation Music (pre-entity music)
 
-## Interaction
+### Interaction
 - Instant Interact
 - Auto Interact **(Coming soon)**
 - Auto Generator **(Coming soon)**
 
-## Other
+### Other
 - Various performance optimisations
 
 ***
 
 # Visual
 
-## Camera
+### Camera
 - Field of View controller
 - Third Person
 
-## Lighting
+### Lighting
 - Fullbright
 - No Fog
 - X-ray effect
@@ -37,7 +37,7 @@
 
 # Entity
 
-## Exploits
+### Exploits
 - Anti Eyefestation
 - Anti Imaginary Friend
 - Anti Pandemonium **(Coming soon)**
@@ -51,7 +51,7 @@
 
 # Notifiers
 
-## Monster notifiers
+### Monster notifiers
 - Node Monsters
 - Pandemonium
 - A60
@@ -60,21 +60,21 @@
 - Eyefestation
 - Mr. Lopee
 
-## Room notifiers
+### Room notifiers
 - Turrets
 - Gauntlets
 - Puzzles
 - Dangerous Rooms
 - Rare Rooms
 
-## Other
+### Other
 - Document Notifier
 
 ***
 
 # ESP
 
-## Interactable ESP
+### Interactable ESP
 - Batteries
 - Items
 - Documents
@@ -84,7 +84,7 @@
 - Generators
 - Levers
 
-## Entity ESP
+### Entity ESP
 - Node Monsters
 - Pandemonium
 - A60
@@ -92,7 +92,7 @@
 - Eyefestation
 - Void Mass
 
-## Player ESP **(Coming soon)**
+### Player ESP **(Coming soon)**
 
-## Other ESP
+### Other ESP
 - Water Beacons
