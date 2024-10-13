@@ -48,6 +48,7 @@ A solo project made by xBackpack.
 - Anti Turret **(Coming soon)**
 
 ***
+
 ### Notifiers
 #### Monster notifiers
 - Node Monsters
@@ -67,6 +68,8 @@ A solo project made by xBackpack.
 
 #### Other
 - Document Notifier
+
+***
 
 ### ESP
 #### Interactable ESP
